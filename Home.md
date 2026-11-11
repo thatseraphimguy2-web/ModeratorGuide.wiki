@@ -1,0 +1,80 @@
+# Welcome to the AviraWynn Moderator Wiki!
+This page is intended to act as a repository for the rules, guidelines, and tools used in moderating Twitch streams and a community Discord. The content is geared towards AviraWynn, but may be applicable or useful in other streams/communities too.
+
+## Table of Contents
+* [Moderation](#Moderation)
+  * [Rules](#Rules)
+  * [Guidelines](#Guidelines)
+* [Twitch](#Twitch)
+
+* Discord
+  
+***
+  
+# Moderation
+As a moderator, you are being trusted with a significant chunk of power. While there is little that you can do that is permanent, you can absolutely disrupt the normal flow of stream.  
+  
+That being said, accidents *will* happen. Banning with a misclick, pinning the wrong message, or clearing channel point redeem history without noticing someone redeemed Shiny Rock \*cough\* are all a part of the mod learning experience.  
+  
+As such, I've put together some rules and guidelines for everyone to follow.
+
+## Rules
+### Rule 1: Operate from a position of respect
+Respect each other, respect the chatters and critters, and most of all, respect Avira. Disrespect comes in the form of insults, slurs, and bullying beyond the point of being funny. Luckily, we all seem to have a very good grasp of the line between teasing and being cruel. However, if you see something you think crosses that line, call it out.
+
+### Rule 2: Avira has the final say
+Feel free to push back and argue ideas and suggestions - you were chosen as a moderator because your voice is valued in the community - as long as you're following rule #1 while doing it. In the end, however, Avira has the final call. This is **her** space, and our main goal is to help make it work that way.
+
+### Rule 3: Read the Twitch Community Guidelines
+Ew, I know, homework, but it's good to have an idea of what is allowed on the platform versus what is not. For example, did you know jokes about unsafe driving (i.e. drinking then driving, or chatting while driving) are actually a suspendable offence?  
+Click [**here**](https://safety.twitch.tv/s/article/Community-Guidelines?language=en_US) to see the guidelines.
+
+## Guidelines
+
+### Don't abuse redeems
+As moderators, we are allowed to refund our own channel points (see [Redeems](#Redeems)). While the temptation may be there to spam redeems, please try to keep it to funny/entertaining moments.
+
+### Trust your gut
+If something doesn't feel right, act on it. Acting can mean a number of different things, but there's a general pathway for escalating actions:
+  
+1. Call it out in chat
+2. Delete the message
+3. Time out the user
+4. Warn the user
+5. Ban the user
+  
+Depending on the context, you can skip steps and go straight to a timeout or ban. Feel free to ping other mods in the Discord for a group discussion if unsure.
+  
+**If in doubt, time them out.**
+  
+***
+  
+# Twitch
+Moderating on Twitch can be a breeze, but it can also be a huge pain in the ass. Moderating on Desktop is almost always easier than moderating on the mobile application, but the most recent mobile update has **significantly** improved both the UI and the ability to moderate.
+  
+## Commands
+There are two different kinds of commands on Twitch, slash (`/`) and exclamation mark (`!`) commands.  The exclamation mark commands are added by various bots within chat, and therefore have a wide variety of uses. Some of these may be limited to moderators, but many are often available to the general chat.
+
+### Slash Commands
+Slash commands come from Twitch itself, and are where the majority of moderator-based actions will come from. Most slash commands are unavailable to general chatters, and are limited to moderators only.
+
+The most common slash commands you will use are:
+  
+Timeout:
+* `/timeout` `[user]` `[duration]` `[reason]` - prevents a user from chatting for [duration]. They can still view stream and the chat, but they cannot use redeems, post GIFs, or generally interact while timed out. I *believe* they can still gift subs, but I haven't been able to confirm this.
+  * `[user]` is a required field, and can either be the chatter's name (i.e. /timeout AviraWynn) or an `@` mention (/timeout @AviraWynn). I personally prefer to use the `@` to ensure I'm spelling the name correctly.
+  * `[duration]` is an optional field, and will default to 600 seconds (10 minutes). Can be entered as seconds, or with a modifier (i.e. 2d = 2 days, 6h = 6 hours). Maximum is 1,209,600 seconds, or 2 weeks.
+  * `[reason]` is an optional field, and just adds a note to the Moderation log.
+* `/untimeout` `[user]` - disables any remaining timeout duration of a timed out user
+ 
+Banning:
+* `/ban` `[user]` `[reason]` - permanently bans a user from chatting, or interacting with stream at all. There is an option to prevent banned users from even viewing stream, however I do not know if this has been activated.
+  * `[user]` is required; see example above.
+  * `[reason]` is optional; see example above.
+* `/unban` `[user]` - reverses the ban on the specified user
+
+Misc:
+* `/shoutout` `[user]` - used to highlight a particular user's channel, providing chat a link to easily follow them. There is also a `!shoutout` command; either can be used. Often used to promote Avira's streamer friends in chat if the auto-shoutout doesn't go off
+* `/announce` `[message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
+* `/raid` `[user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
+* `/unraid` - cancels any current raid countdown
