@@ -6,6 +6,7 @@ This page is intended to act as a repository for the rules, guidelines, and tool
   * [Rules](#Rules)
   * [Guidelines](#Guidelines)
 * [Twitch](#Twitch)
+  * [Commands](#Commands)
 
 * Discord
   
@@ -53,7 +54,7 @@ Depending on the context, you can skip steps and go straight to a timeout or ban
 Moderating on Twitch can be a breeze, but it can also be a huge pain in the ass. Moderating on Desktop is almost always easier than moderating on the mobile application, but the most recent mobile update has **significantly** improved both the UI and the ability to moderate.
   
 ## Commands
-There are two different kinds of commands on Twitch, slash (`/`) and exclamation mark (`!`) commands.  The exclamation mark commands are added by various bots within chat, and therefore have a wide variety of uses. Some of these may be limited to moderators, but many are often available to the general chat.
+There are two different kinds of commands on Twitch, slash (`/`) and exclamation mark (`!`) commands.
 
 ### Slash Commands
 Slash commands come from Twitch itself, and are where the majority of moderator-based actions will come from. Most slash commands are unavailable to general chatters, and are limited to moderators only.
@@ -78,3 +79,19 @@ Misc:
 * `/announce` `[message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
 * `/raid` `[user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
 * `/unraid` - cancels any current raid countdown
+  
+### Exclamation Mark Commands
+Exclamation mark commands are added by various bots within chat, and therefore have a wide variety of uses. Some of these may be limited to moderators, but many are often available to the general chat.
+  
+There are three primary chat bots that are used in Avira's channel:
+* Sery bot
+* StreamElements
+* MixItUp (a.k.a soks_bot)
+
+### Sery bot
+Full command list [here](https://docs.sery.bot/commands/all-commands-az/) - note that not all of these commands are active.
+Sery is more of a fellow moderator than a chat bot, but has still accumulated a fair share of chat commands from its' development over the years. The ones most used in Avira's chat are `!dadjoke` or the various animal fact commands. These are available to all chatters.
+
+### StreamElements
+Command list [here](https://streamelements.com/avirawynn/commands).
+StreamElements is the 
