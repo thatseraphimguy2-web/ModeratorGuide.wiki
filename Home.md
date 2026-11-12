@@ -60,24 +60,30 @@ There are two different kinds of commands on Twitch, slash (`/`) and exclamation
 Slash commands come from Twitch itself, and are where the majority of moderator-based actions will come from. Most slash commands are unavailable to general chatters, and are limited to moderators only.
 
 The most common slash commands you will use are:
+
+**Warn:**
+* `/warn [user] [reason]` - presents the specified user with a warning that they have to accept prior to being able to chat again. Their acceptance of the warning is noted in the moderator logs.
+  * `[user]` is a required field, and can either be the chatter's name (i.e. /timeout AviraWynn) or an `@` mention (/timeout @AviraWynn). I personally prefer to use the `@` to ensure I'm spelling the name correctly.
+  * `[reason]` technically optional but highly recommended, as it is what is displayed to the user to accept.
   
 **Timeout:**
-* `/timeout` `[user]` `[duration]` `[reason]` - prevents a user from chatting for [duration]. They can still view stream and the chat, but they cannot use redeems, post GIFs, or generally interact while timed out. I *believe* they can still gift subs, but I haven't been able to confirm this.
-  * `[user]` is a required field, and can either be the chatter's name (i.e. /timeout AviraWynn) or an `@` mention (/timeout @AviraWynn). I personally prefer to use the `@` to ensure I'm spelling the name correctly.
+* `/timeout [user] [duration] [reason]` - prevents a user from chatting for [duration]. They can still view stream and the chat, but they cannot use redeems, post GIFs, or generally interact while timed out. I *believe* they can still gift subs, but I haven't been able to confirm this.
+  * `[user]` is required; see example above.
   * `[duration]` is an optional field, and will default to 600 seconds (10 minutes). Can be entered as seconds, or with a modifier (i.e. 2d = 2 days, 6h = 6 hours). Maximum is 1,209,600 seconds, or 2 weeks.
   * `[reason]` is an optional field, and just adds a note to the Moderation log.
 * `/untimeout` `[user]` - disables any remaining timeout duration of a timed out user
  
 **Banning:**
-* `/ban` `[user]` `[reason]` - permanently bans a user from chatting, or interacting with stream at all. There is an option to prevent banned users from even viewing stream, however I do not know if this has been activated.
+* `/ban [user] [reason]` - permanently bans a user from chatting, or interacting with stream at all. There is an option to prevent banned users from even viewing stream, however I do not know if this has been activated.
   * `[user]` is required; see example above.
   * `[reason]` is optional; see example above.
 * `/unban` `[user]` - reverses the ban on the specified user
 
 **Misc:**
-* `/shoutout` `[user]` - used to highlight a particular user's channel, providing chat a link to easily follow them. There is also a `!shoutout` command; either can be used. Often used to promote Avira's streamer friends in chat if the auto-shoutout doesn't go off
-* `/announce` `[message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
-* `/raid` `[user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
+* `/poll` - opens the Poll menu - see 
+* `/shoutout [user]` - used to highlight a particular user's channel, providing chat a link to easily follow them. There is also a `!shoutout` command; either can be used. Often used to promote Avira's streamer friends in chat if the auto-shoutout doesn't go off
+* `/announce [message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
+* `/raid [user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
 * `/unraid` - cancels any current raid countdown
   
 ### Exclamation Mark Commands
@@ -103,4 +109,24 @@ For example, when adding the `!yawn` command, I used `!cmd add yawn Awiwi has ya
 The MixItUp bot is the main one in chat, but is controlled almost entirely through the desktop application. Things like quotes, tracking the daily mushrooms, `!consume`ing mushrooms, and finding out how stinky Avira is (100% all the time) are all powered through MixItUp. As the control is done through the desktop, only Avira has the power to add, change, or remove commands.
 
 ## Chat Actions
-While chat commands are useful, there are other ways to perform moderator activities.
+While chat commands are useful, there are other ways to perform in-chat activities. In particular:
+  
+*Pinning messages
+*Timing out
+*Banning
+*Polls
+*Predictions
+
+### Desktop
+Moderating on desktop will differ slightly depending on if you're in Moderator View (see [here](#Moderator View)) and/or if you have 7tv installed.
+
+**Pinning:**
+Pinning messages attaches them to the top of chat and, on desktop, is very straightforward. Hover over a message and a small pin icon will appear. Click it, and it and you will be asked to confirm you want to pin that particular message. Once pinned, you will be asked to set a duration, with the default being 20 minutes. Even once it's been pinned, you can unpin it at any time by clicking the three vertical dots and selecting "Unpin this message"
+
+**Timing out or banning:**
+In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:
+*🚫 to ban them
+*🕔 to time them out for 10 minutes
+*⚠️ to warn them
+  * a secondary menu will open with the chat rules populated so you can choose which one(s) to warn about, or you can enter your own.
+*or the fourth icon to mod them (maybe don't do this?)
