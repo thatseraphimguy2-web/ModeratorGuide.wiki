@@ -95,18 +95,18 @@ There are three primary chat bots that are used in Avira's channel:
 * StreamElements
 * MixItUp (a.k.a ~~Avira's spawn~~ ~~crotch goblin~~ ~~little shit~~ soks_bot)
 
-**Sery bot:**
+**Sery bot:**  
 Full command list [here](https://docs.sery.bot/commands/all-commands-az/) - note that not all of these commands are active.
 Sery is more of a fellow moderator than a chat bot, but has still accumulated a fair share of chat commands from its' development over the years. The ones most used in Avira's chat are `!dadjoke` or the various animal fact commands. These are available to all chatters.
 
-**StreamElements:**
+**StreamElements:**  
 Command list [here](https://streamelements.com/avirawynn/commands).
 StreamElements is the bot we (as moderators) have the most control over. It is responsible for commands such as `!followage`, `!roulette`, and `!tsun`.
 It has a mix of general and moderator-level commands, and new commands can be added with simple variables.
 To add a new command, use `!cmd add [command name (no exclamation mark)] [command text]`
 For example, when adding the `!yawn` command, I used `!cmd add yawn Awiwi has yawned {$count yawn} times... tell her to fix her sleep schedule`. The `{$count yawn}` is a variable that increased each time the `!yawn` command is used.
 
-**MixItUp:**
+**MixItUp:**  
 The MixItUp bot is the main one in chat, but is controlled almost entirely through the desktop application. Things like quotes, tracking the daily mushrooms, `!consume`ing mushrooms, and finding out how stinky Avira is (100% all the time) are all powered through MixItUp. As the control is done through the desktop, only Avira has the power to add, change, or remove commands.
 
 ## Chat Actions
@@ -134,7 +134,7 @@ Old:
 ~~Don't even try it's not worth it~~ To pin a message, long-press on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you long pressed on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
 
 ## Timing Out/Banning
-In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:
+In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:  
 * 🚫 to ban them  
 * 🕔 to time them out for 10 minutes  
 * ⚠️ to warn them  
