@@ -130,14 +130,13 @@ Pinning on mobile, however, can be a godforsaken nightmare, depending on your ap
 New:  
 To pin a message, long-press on that message and you will be presented with three options - pin, copy, or reply. Select "pin" to pin the message. From there, the pinned message can be interacted with. Select "Unpin after" to be able to set the duration of the pin.
 
-Old:
-~~Don't do it, it's not worth it~~ To pin a message, long-press on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you long pressed on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
+Old:  
+~~Don't even try it's not worth it~~ To pin a message, long-press on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you long pressed on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
 
-
-**Timing out or banning:**  
+## Timing Out/Banning
 In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:
-*🚫 to ban them
-*🕔 to time them out for 10 minutes
-*⚠️ to warn them
+* 🚫 to ban them  
+* 🕔 to time them out for 10 minutes  
+* ⚠️ to warn them  
   * a secondary menu will open with the chat rules populated so you can choose which one(s) to warn about, or you can enter your own.
-*or the fourth icon to mod them (maybe don't do this?)
+* 👤 to mod them (maybe don't do this one?)
