@@ -61,26 +61,27 @@ Slash commands come from Twitch itself, and are where the majority of moderator-
 
 The most common slash commands you will use are:
 
-**Warn:**
+**Warn:**  
 * `/warn [user] [reason]` - presents the specified user with a warning that they have to accept prior to being able to chat again. Their acceptance of the warning is noted in the moderator logs.
   * `[user]` is a required field, and can either be the chatter's name (i.e. /timeout AviraWynn) or an `@` mention (/timeout @AviraWynn). I personally prefer to use the `@` to ensure I'm spelling the name correctly.
   * `[reason]` technically optional but highly recommended, as it is what is displayed to the user to accept.
   
-**Timeout:**
+**Timeout:**  
 * `/timeout [user] [duration] [reason]` - prevents a user from chatting for [duration]. They can still view stream and the chat, but they cannot use redeems, post GIFs, or generally interact while timed out. I *believe* they can still gift subs, but I haven't been able to confirm this.
   * `[user]` is required; see example above.
   * `[duration]` is an optional field, and will default to 600 seconds (10 minutes). Can be entered as seconds, or with a modifier (i.e. 2d = 2 days, 6h = 6 hours). Maximum is 1,209,600 seconds, or 2 weeks.
   * `[reason]` is an optional field, and just adds a note to the Moderation log.
 * `/untimeout` `[user]` - disables any remaining timeout duration of a timed out user
  
-**Banning:**
+**Banning:**  
 * `/ban [user] [reason]` - permanently bans a user from chatting, or interacting with stream at all. There is an option to prevent banned users from even viewing stream, however I do not know if this has been activated.
   * `[user]` is required; see example above.
   * `[reason]` is optional; see example above.
 * `/unban` `[user]` - reverses the ban on the specified user
 
-**Misc:**
-* `/poll` - opens the Poll menu - see 
+**Misc:**  
+* `/poll` - opens the Poll menu - see [Polls](#Polls)
+* `/prediction` - opens the Prediction menu - see [Predictions](#Predictions)
 * `/shoutout [user]` - used to highlight a particular user's channel, providing chat a link to easily follow them. There is also a `!shoutout` command; either can be used. Often used to promote Avira's streamer friends in chat if the auto-shoutout doesn't go off
 * `/announce [message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
 * `/raid [user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
@@ -110,20 +111,30 @@ The MixItUp bot is the main one in chat, but is controlled almost entirely throu
 
 ## Chat Actions
 While chat commands are useful, there are other ways to perform in-chat activities. In particular:
+   
+* Pinning messages
+* Timing out
+* Banning
+* Polls
+* Predictions
+
+### Pinning
+Pinning messages attaches them to the top of chat for all to see.
   
-*Pinning messages
-*Timing out
-*Banning
-*Polls
-*Predictions
+**Desktop**  
+Pinning on desktop is very straightforward. Hover over a message and a small pin icon will appear. Click it, and it and you will be asked to confirm you want to pin that particular message. Once pinned, you will be asked to set a duration, with the default being 20 minutes. Even once it's been pinned, you can unpin it at any time by clicking the three vertical dots and selecting "Unpin this message"
 
-### Desktop
-Moderating on desktop will differ slightly depending on if you're in Moderator View (see [here](#Moderator View)) and/or if you have 7tv installed.
+**Mobile**  
+Pinning on mobile, however, can be a godforsaken nightmare, depending on your application version. I will include screenshots of both the old and the new versions, just to cover the bases.
+  
+New:  
+To pin a message, long-press on that message and you will be presented with three options - pin, copy, or reply. Select "pin" to pin the message. From there, the pinned message can be interacted with. Select "Unpin after" to be able to set the duration of the pin.
 
-**Pinning:**
-Pinning messages attaches them to the top of chat and, on desktop, is very straightforward. Hover over a message and a small pin icon will appear. Click it, and it and you will be asked to confirm you want to pin that particular message. Once pinned, you will be asked to set a duration, with the default being 20 minutes. Even once it's been pinned, you can unpin it at any time by clicking the three vertical dots and selecting "Unpin this message"
+Old:
+~~Don't do it, it's not worth it~~ To pin a message, long-press on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you long pressed on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
 
-**Timing out or banning:**
+
+**Timing out or banning:**  
 In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:
 *🚫 to ban them
 *🕔 to time them out for 10 minutes
