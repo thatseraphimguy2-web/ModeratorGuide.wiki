@@ -1,3 +1,4 @@
+<a id="top"></a>
 While chat commands are useful, there are other ways to perform in-chat activities. In particular:
    
 * [Pinning messages](#pinning-messages)
@@ -20,6 +21,8 @@ To pin a message, long-press on that message and you will be presented with thre
 **Old:**  
 ~~Don't even try it's not worth it~~ To pin a message, tap on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you tapped on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
 
+-# [Back to top](#top)
+
 ## Deleting Messages
 Sometimes, someone will say something that you don't want people to see, but isn't worth a timing out - that's where deleting messages comes in. I'm not aware of any way to undelete a message, but the chatter can easily re-send any messages that are mistakenly deleted.
 
@@ -29,6 +32,8 @@ If you have 7tv installed and the "Swipe Moderation Controls" toggle on, you can
 
 ### Mobile
 Tap on the user's name, and scroll down until the "Delete Message" option appears and select it.
+
+-# [Back to top](#top)
 
 ## Timing Out or Banning
 ### Desktop
@@ -43,6 +48,10 @@ As above, if you have 7tv installed, you can click and drag further until the ba
 ### Mobile
 In the mobile app, it is also easy to time out or ban someone (so easy in fact, you can do it while holding your phone weird while going up stairs - TWICE). Tap on the user's name to bring up their user card. One of the very first things you will see is a series of buttons for timing out or banning that user. To modify the timeout duration, scroll to the bottom of the user card - the maximum duration is 10 minutes.
 
+-# [Back to top](#top)
+
 ## AutoMod
 AutoMod is a Twitch-based system that acts as a filter for chat messages. If a chat message passes through that matches one of the blocked terms, it is held by AutoMod until a (human) moderator either approves or denies it.  
 Both desktop and mobile have the same user experience with AutoMod - the message will show up as highlighted in the chat itself, with the reason the message was held and an option to approve or deny it. The message will also appear in the AutoMod pane of [[Mod View]].
+
+-# [Back to top](#top)
