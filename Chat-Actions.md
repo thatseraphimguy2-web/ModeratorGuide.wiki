@@ -5,6 +5,8 @@ While chat commands are useful, there are other ways to perform in-chat activiti
 * [Deleting messages](#deleting-messages)
 * [Timing Out or Banning](#timing-out-or-banning)
 * [AutoMod](#automod)
+* [Polls](#polls)
+* [Predictions](#predictions)
 
 ## Pinning Messages
 Pinning messages attaches them to the top of chat for all to see.
@@ -52,6 +54,6 @@ In the mobile app, it is also easy to time out or ban someone (so easy in fact, 
 
 ## AutoMod
 AutoMod is a Twitch-based system that acts as a filter for chat messages. If a chat message passes through that matches one of the blocked terms, it is held by AutoMod until a (human) moderator either approves or denies it.  
-Both desktop and mobile have the same user experience with AutoMod - the message will show up as highlighted in the chat itself, with the reason the message was held and an option to approve or deny it. The message will also appear in the AutoMod pane of [[Mod View]].
+Both desktop and mobile have the same user experience with AutoMod - the message will show up as highlighted in the chat itself, with the reason the message was held and an option to approve or deny it. The message will also appear in the AutoMod Queue pane of [[Moderator View]].
 
 [Back to top](#top)
