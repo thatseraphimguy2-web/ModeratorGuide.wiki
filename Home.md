@@ -6,72 +6,10 @@ This page is intended to act as a repository for the rules, guidelines, and tool
   * [Rules](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/Moderation#Rules)
   * [Guidelines](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/Moderation#Guidelines)
   * [Tools](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/Moderation#Tools)
-* [Twitch](#Twitch)
-  * [Commands](#Commands)
-***
-  
-
-  
-***
-  
-# Twitch
-Moderating on Twitch can be a breeze, but it can also be a huge pain in the ass. Moderating on Desktop is almost always easier than moderating on the mobile application, but the most recent mobile update has **significantly** improved both the UI and the ability to moderate.
-  
-## Chat Commands
-There are two different kinds of commands on Twitch, slash (`/`) and exclamation mark (`!`) commands.
-
-### Slash Commands
-Slash commands come from Twitch itself, and are where the majority of moderator-based actions will come from. Most slash commands are unavailable to general chatters, and are limited to moderators only.
-
-The most common slash commands you will use are:
-
-**Warn:**  
-* `/warn [user] [reason]` - presents the specified user with a warning that they have to accept prior to being able to chat again. Their acceptance of the warning is noted in the moderator logs.
-  * `[user]` is a required field, and can either be the chatter's name (i.e. /timeout AviraWynn) or an `@` mention (/timeout @AviraWynn). I personally prefer to use the `@` to ensure I'm spelling the name correctly.
-  * `[reason]` technically optional but highly recommended, as it is what is displayed to the user to accept.
-  
-**Timeout:**  
-* `/timeout [user] [duration] [reason]` - prevents a user from chatting for [duration]. They can still view stream and the chat, but they cannot use redeems, post GIFs, or generally interact while timed out. I *believe* they can still gift subs, but I haven't been able to confirm this.
-  * `[user]` is required; see example above.
-  * `[duration]` is an optional field, and will default to 600 seconds (10 minutes). Can be entered as seconds, or with a modifier (i.e. 2d = 2 days, 6h = 6 hours). Maximum is 1,209,600 seconds, or 2 weeks.
-  * `[reason]` is an optional field, and just adds a note to the Moderation log.
-* `/untimeout` `[user]` - disables any remaining timeout duration of a timed out user
- 
-**Banning:**  
-* `/ban [user] [reason]` - permanently bans a user from chatting, or interacting with stream at all. There is an option to prevent banned users from even viewing stream, however I do not know if this has been activated.
-  * `[user]` is required; see example above.
-  * `[reason]` is optional; see example above.
-* `/unban` `[user]` - reverses the ban on the specified user
-
-**Misc:**  
-* `/poll` - opens the Poll menu - see [Polls](#Polls)
-* `/prediction` - opens the Prediction menu - see [Predictions](#Predictions)
-* `/shoutout [user]` - used to highlight a particular user's channel, providing chat a link to easily follow them. There is also a `!shoutout` command; either can be used. Often used to promote Avira's streamer friends in chat if the auto-shoutout doesn't go off
-* `/announce [message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
-* `/raid [user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
-* `/unraid` - cancels any current raid countdown
-  
-### Exclamation Mark Commands
-Exclamation mark commands are added by various bots within chat, and therefore have a wide variety of uses. Some of these may be limited to moderators, but many are often available to the general chat.
-  
-There are three primary chat bots that are used in Avira's channel:
-* Sery bot
-* StreamElements
-* MixItUp (a.k.a ~~Avira's spawn~~ ~~crotch goblin~~ ~~little shit~~ soks_bot)
-
-**Sery bot:**  
-Full command list [here](https://docs.sery.bot/commands/all-commands-az/) - note that not all of these commands are active.
-Sery is more of a fellow moderator than a chat bot, but has still accumulated a fair share of chat commands from its' development over the years. The ones most used in Avira's chat are `!dadjoke` or the various animal fact commands. These are available to all chatters.
-
-**StreamElements:**  
-Command list [here](https://streamelements.com/avirawynn/commands).
-StreamElements is the bot we (as moderators) have the most control over. It is responsible for commands such as `!followage`, `!roulette`, and `!tsun`.
-It has a mix of general and moderator-level commands, and new commands can be added with simple variables.
-To add a new command, use `!cmd add [command name (no exclamation mark)] [command text]`
-For example, when adding the `!yawn` command, I used `!cmd add yawn Awiwi has yawned {$count yawn} times... tell her to fix her sleep schedule`. The `{$count yawn}` is a variable that increased each time the `!yawn` command is used.
-
-**MixItUp:**  
-The MixItUp bot is the main one in chat, but is controlled almost entirely through the desktop application. Things like quotes, tracking the daily mushrooms, `!consume`ing mushrooms, and finding out how stinky Avira is (100% all the time) are all powered through MixItUp. As the control is done through the desktop, only Avira has the power to add, change, or remove commands.
+* [[Tools]]
+  * [[Chat Commands]]
+  * [[Chat Actions]]
+  * [[Moderator View]]
 
 ## Chat Actions
 While chat commands are useful, there are other ways to perform in-chat activities. In particular:
