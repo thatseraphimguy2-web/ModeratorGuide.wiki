@@ -18,7 +18,7 @@ Click [**here**](https://safety.twitch.tv/s/article/Community-Guidelines?languag
 # Guidelines
 
 ## Don't abuse redeems
-As moderators, we are allowed to refund our own channel points (see [Redeems](#Redeems)). While the temptation may be there to spam redeems, please try to keep it to funny/entertaining moments.
+As moderators, we are allowed to refund our own channel points (see [Redeems](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/Moderator-View/#reward-requests-queue)). While the temptation may be there to spam redeems, please try to keep it to funny/entertaining moments.
 
 ## Trust your gut
 If something doesn't feel right, act on it. Acting can mean a number of different things, but there's a general pathway for escalating actions:
