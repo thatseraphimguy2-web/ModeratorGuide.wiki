@@ -29,7 +29,8 @@ To pin a message, long-press on that message and you will be presented with thre
 Sometimes, someone will say something that you don't want people to see, but isn't worth a timing out - that's where deleting messages comes in. I'm not aware of any way to undelete a message, but the chatter can easily re-send any messages that are mistakenly deleted.
 
 ### Desktop
-As with pinning, when hovering over a message, a small trash icon will appear. This isn't Avi's home, but instead a button you can use to delete the message.  
+**I would recommend hitting the gear icon below chat and making sure "Show Mod Icons" is toggled on.**  
+Beside each message, there will be four small icons, one of them a trash can. This isn't Avira's home, but a button that can be used to delete that message.
 If you have 7tv installed and the "Swipe Moderation Controls" toggle on, you can instead click and drag from the left-hand side until the bar turns yellow and says "Delete". Once released, the message will be deleted.
 
 ### Mobile
@@ -45,6 +46,7 @@ In standard desktop view, you can click on a user's name to bring up their user 
 * ⚠️ to warn them (a secondary menu will open with the chat rules populated so you can choose which one(s) to warn about, or you can enter your own.)
 * 👤 to mod them (maybe don't do this one unless asked to)
 
+With "Show Mod Icons" toggled on as above, the first three icons will also appear beside each message.
 As above, if you have 7tv installed, you can click and drag further until the bar turns orange (timing out, with the duration increasing the further you drag) or red (banning).
 
 ### Mobile
