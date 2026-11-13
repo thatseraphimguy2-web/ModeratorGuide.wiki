@@ -17,10 +17,10 @@ The modules are:
 * [Reward Requests Queue](#reward-request-queue)
 * [Community](#community)
 
-# Stream
+## Stream
 This pane holds the video player for the stream, along with stream information like concurrent viewers, stream tags, category, and title.
 
-# Chat
+## Chat
 This pane holds the chat box, and retains all of the normal chat commands and actions available in regular mode. Click the three vertical buttons in the top left hand corner to access your personal chat settings (similar to the gear icon in normal view), and the gear icon in Moderator View to access global chat settings.
 
 ### Shield Mode
