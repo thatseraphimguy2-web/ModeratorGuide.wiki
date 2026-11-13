@@ -1,4 +1,4 @@
-# Chat Commands
+<a id="top"></a>
 There are two different kinds of commands on Twitch:
 * [Slash](#slash-commands) (`/`)
 * [Exclamation mark](#exclamation-mark-commands) (`!`)
@@ -33,6 +33,8 @@ The most common slash commands you will use are:
 * `/announce [message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
 * `/raid [user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
 * `/unraid` - cancels any current raid countdown
+
+[Back to top](#top)
   
 ## Exclamation Mark Commands
 Exclamation mark commands are added by various bots within chat, and therefore have a wide variety of uses. Some of these may be limited to moderators, but many are often available to the general chat.
@@ -55,3 +57,5 @@ For example, when adding the `!yawn` command, I used `!cmd add yawn Awiwi has ya
 
 ### MixItUp
 The MixItUp bot is the main one in chat, but is controlled almost entirely through the desktop application. Things like quotes, tracking the daily mushrooms, `!consume`ing mushrooms, and finding out how stinky Avira is (100% all the time) are all powered through MixItUp. As the control is done through the desktop, only Avira has the power to add, change, or remove commands.
+
+[Back to top](#top)
