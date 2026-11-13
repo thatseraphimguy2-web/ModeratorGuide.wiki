@@ -5,6 +5,7 @@ While chat commands are useful, there are other ways to perform in-chat activiti
 * [Timing out or banning](#timing-out-or-banning)
 * Polls
 * Predictions
+* AutoMod
 
 ## Pinning Messages
 Pinning messages attaches them to the top of chat for all to see.
@@ -19,16 +20,27 @@ Pinning on mobile, however, can be a godforsaken nightmare, depending on your ap
 To pin a message, long-press on that message and you will be presented with three options - pin, copy, or reply. Select "pin" to pin the message. From there, the pinned message can be interacted with. Select "Unpin after" to be able to set the duration of the pin.
 
 **Old:**  
-~~Don't even try it's not worth it~~ To pin a message, tap on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you long pressed on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
+~~Don't even try it's not worth it~~ To pin a message, tap on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you tapped on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
+
+## Deleting Messages
+Sometimes, someone will say something that you don't want people to see, but isn't worth a timing out - that's where deleting messages comes in. I'm not aware of any way to undelete a message, but the chatter can easily re-send any messages that are mistakenly deleted.
+
+### Desktop
+As with pinning, when hovering over a message, a small trash icon will appear. This isn't Avi's home, but instead a button you can use to delete the message.  
+If you have 7tv installed and the "Swipe Moderation Controls" toggle on, you can instead click and drag from the left-hand side until the bar turns yellow and says "Delete". Once released, the message will be deleted.
+
+### Mobile
+Tap on the user's name, and scroll down until the "Delete Message" option appears and select it.
 
 ## Timing Out Or Banning
-
 ### Desktop
 In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:  
 * 🚫 to ban them  
 * 🕔 to time them out for 10 minutes  
 * ⚠️ to warn them (a secondary menu will open with the chat rules populated so you can choose which one(s) to warn about, or you can enter your own.)
 * 👤 to mod them (maybe don't do this one unless asked to)
+
+As above, if you have 7tv installed, you can click and drag further until the bar turns orange (timing out, with the duration increasing the further you drag) or red (banning).
 
 ### Mobile
 In the mobile app, it is also easy to time out or ban someone (so easy in fact, you can do it while holding your phone weird while going up stairs - TWICE). Tap on the user's name to bring up their user card. One of the very first things you will see is a series of buttons for timing out or banning that user. To modify the timeout duration, scroll to the bottom of the user card - the maximum duration is 10 minutes.
