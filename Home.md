@@ -1,7 +1,7 @@
 # Welcome to the AviraWynn Moderator Wiki!
 This page is intended to act as a repository for the rules, guidelines, and tools used in moderating Twitch streams. The content is geared towards AviraWynn, but may be applicable or useful in other streams/communities too.
 
-## Please see the following page for rules and guidelines!
+## Rules and Guidelines
 * [[Moderation]]
   * [Rules](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/moderation#rules)
   * [Guidelines](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/moderation#guidelines)
