@@ -56,3 +56,30 @@ Any messages held by AutoMod will appear here, along with the reason why it was 
 
 ## Active Mods
 This is just a list of all moderators, grouped into those with an active connection to chat and those without.
+
+## Whispers
+This will show any whispers (Twitch DMs) that have been sent to you personally - you won't see other moderator's whispers.
+
+## Suspicious User Activity
+Some Twitch users are flagged as suspicious, often through either repeated timeout/bans or reports from other channels. These show up with a yellow highlight in chat, and their activity is logged here.
+
+## Unban Requests
+Once someone has been banned, they have an option to submit an appeal. Once submitted, you can either choose to uphold the ban, preventing further appeals, or you can revert the ban. Even if the ban is upheld, the user can be unbanned again later manually.
+
+## Predictions
+See [Predictions](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/chat-actions#predictions).
+
+## Batch Reporting Tool
+This allows for bulk reporting of banned or timed out users - useful for if there is a surge of bots or an unruly raid where multiple users need to be reported.
+
+## Activity Feed
+This module shows all chat activity that is not sending a message. The main ones you'll see are:
+* Bits use
+* Follows
+* Subscriptions (both gifted and not)
+* Channel point use
+* Raids
+* Watch streaks
+This is most useful in the context of a Subathon, where the activity feed can be monitored for events that may otherwise have been missed.
+
+## Reward Requests Queue
