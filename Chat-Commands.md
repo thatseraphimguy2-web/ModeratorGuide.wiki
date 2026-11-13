@@ -1,7 +1,7 @@
 # Chat Commands
 There are two different kinds of commands on Twitch:
 * [Slash](#slash-commands) (`/`)
-* [Exclamation mark](#exclamation-mark) (`!`)
+* [Exclamation mark](#exclamation-mark-commands) (`!`)
 
 ## Slash Commands
 Slash commands come from Twitch itself, and are where the majority of moderator-based actions will come from. Most slash commands are unavailable to general chatters, and are limited to moderators only.
