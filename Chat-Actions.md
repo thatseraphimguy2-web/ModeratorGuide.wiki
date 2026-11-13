@@ -3,9 +3,7 @@ While chat commands are useful, there are other ways to perform in-chat activiti
 * [Pinning messages](#pinning-messages)
 * [Deleting messages](#deleting-messages)
 * [Timing out or banning](#timing-out-or-banning)
-* Polls
-* Predictions
-* AutoMod
+* [AutoMod](#automod)
 
 ## Pinning Messages
 Pinning messages attaches them to the top of chat for all to see.
@@ -44,3 +42,7 @@ As above, if you have 7tv installed, you can click and drag further until the ba
 
 ### Mobile
 In the mobile app, it is also easy to time out or ban someone (so easy in fact, you can do it while holding your phone weird while going up stairs - TWICE). Tap on the user's name to bring up their user card. One of the very first things you will see is a series of buttons for timing out or banning that user. To modify the timeout duration, scroll to the bottom of the user card - the maximum duration is 10 minutes.
+
+## AutoMod
+AutoMod is a Twitch-based system that acts as a filter for chat messages. If a chat message passes through that matches one of the blocked terms, it is held by AutoMod until a (human) moderator either approves or denies it.  
+Both desktop and mobile have the same user experience with AutoMod - the message will show up as highlighted in the chat itself, with the reason the message was held and an option to approve or deny it. The message will also appear in the AutoMod pane of [[Mod View]].
