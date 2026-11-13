@@ -1,3 +1,4 @@
+<a id="top"></a>
 While the vast majority of moderation activities can be done in regular chat view, there are some tasks that can only be done through Moderator View. In addition, you are presented with more information, history, logs etc. in Mod View. To access it, either click on the sword icon below chat (on desktop) or tap the three dots beside the text box and select "Moderator View" (on mobile).  
   
 The initial appearance on desktop may be slightly overwhelming, but one of the best things about Mod View is how much you can customise it to your needs. For any of the available modules, you can click the three vertical dots and select "Minimize to Dock" to have it moved to the side bar. Conversely, you can click any of the icons on the side bar, click the three vertical dots, and select "Move to Grid" to have it appear on screen. You can also select "Popout" to have that module appear in its own browser window, freeing up space in the grid while maintaining visibility. You can also rearrange and resize the grid as needed.
@@ -19,6 +20,8 @@ The modules are:
 
 ## Stream
 This pane holds the video player for the stream, along with stream information like concurrent viewers, stream tags, category, and title.
+  
+[Back to top](#top)
 
 ## Chat
 This pane holds the chat box, and retains all of the normal chat commands and actions available in regular mode. Click the three vertical buttons in the top left hand corner to access your personal chat settings (similar to the gear icon in normal view), and the gear icon in Moderator View to access global chat settings.
@@ -47,30 +50,48 @@ This restricts each chatter to only posting a message every X seconds. Mods and 
 
 ### Blocked and Permitted Terms
 This is where particular words can be added or removed from AutoMod's filter. See [Automod Queue](#automod-queue) for more information.
+  
+[Back to top](#top)
 
 ## Mod Actions
 This is a log of all actions taken by moderators - things like deleting messages, shouting out other streamers, or giving warnings will all appear here.
+  
+[Back to top](#top)
 
 ## AutoMod Queue
 Any messages held by AutoMod will appear here, along with the reason why it was held and who permitted/denied it. You will also be given the option to add the caught term as a permitted term, meaning AutoMod will allow messages containing that term through in the future (useful if the streamer decides to nickname a character after a bodily fluid). Conversely, you can specify terms to be blocked that will hold those messages in chat.
+  
+[Back to top](#top)
 
 ## Active Mods
 This is just a list of all moderators, grouped into those with an active connection to chat and those without.
+  
+[Back to top](#top)
 
 ## Whispers
 This will show any whispers (Twitch DMs) that have been sent to you personally - you won't see other moderator's whispers.
+  
+[Back to top](#top)
 
 ## Suspicious User Activity
 Some Twitch users are flagged as suspicious, often through either repeated timeout/bans or reports from other channels. These show up with a yellow highlight in chat, and their activity is logged here.
+  
+[Back to top](#top)
 
 ## Unban Requests
 Once someone has been banned, they have an option to submit an appeal. Once submitted, you can either choose to uphold the ban, preventing further appeals, or you can revert the ban. Even if the ban is upheld, the user can be unbanned again later manually.
+  
+[Back to top](#top)
 
 ## Predictions
 See [Predictions](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/chat-actions#predictions).
+  
+[Back to top](#top)
 
 ## Batch Reporting Tool
 This allows for bulk reporting of banned or timed out users - useful for if there is a surge of bots or an unruly raid where multiple users need to be reported.
+  
+[Back to top](#top)
 
 ## Activity Feed
 This module shows all chat activity that is not sending a message. The main ones you'll see are:
@@ -81,5 +102,17 @@ This module shows all chat activity that is not sending a message. The main ones
 * Raids
 * Watch streaks
 This is most useful in the context of a Subathon, where the activity feed can be monitored for events that may otherwise have been missed.
+  
+[Back to top](#top)
 
 ## Reward Requests Queue
+This is where channel point redeems are managed. The system is odd - when a channel point redeem is used, it sends a "request" to the queue. This request can be approved or denied by moderators. However, in most cases, the redeem is handled by an external party (in our case, MixItUp), where it bypasses the queue completely, and appears on-stream or in-chat almost instantaneously. There are exceptions (such as the Shiny Rock redeem) that need to be handled manually, but for the most part the Reward Requests queue can be ignored.
+  
+Another exception is the refunding of channel points, either if a redeem is broken, missed, or in the case of moderators, deliberately refunded. To do this, I often find it easier to click the "<" in the Reward Requests Queue panel. This will show a list of each redeem, and the number of queued requests for each one. Clicking into each list allows you to either "Complete" or "Reject" redeems, either individually or in bulk. Completing a redeem will remove it from the queue, where Rejecting it will refund channel points to the user. Even if a redeem has already been completed (such as throwing Rupees or spawning the Keys of Doom) it can be Rejected to refund the points.
+  
+[Back to top](#top)
+
+## Community
+
+  
+[Back to top](#top)
