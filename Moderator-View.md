@@ -47,3 +47,12 @@ This restricts each chatter to only posting a message every X seconds. Mods and 
 
 ### Blocked and Permitted Terms
 This is where particular words can be added or removed from AutoMod's filter. See [Automod Queue](#automod-queue) for more information.
+
+## Mod Actions
+This is a log of all actions taken by moderators - things like deleting messages, shouting out other streamers, or giving warnings will all appear here.
+
+## AutoMod Queue
+Any messages held by AutoMod will appear here, along with the reason why it was held and who permitted/denied it. You will also be given the option to add the caught term as a permitted term, meaning AutoMod will allow messages containing that term through in the future (useful if the streamer decides to nickname a character after a bodily fluid). Conversely, you can specify terms to be blocked that will hold those messages in chat.
+
+## Active Mods
+This is just a list of all moderators, grouped into those with an active connection to chat and those without.
