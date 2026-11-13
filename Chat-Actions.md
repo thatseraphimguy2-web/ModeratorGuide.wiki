@@ -2,7 +2,7 @@ While chat commands are useful, there are other ways to perform in-chat activiti
    
 * [Pinning messages](#pinning-messages)
 * [Deleting messages](#deleting-messages)
-* [Timing out or banning](#timing-out-or-banning)
+* [Timing Out or Banning](#timing-out-or-banning)
 * [AutoMod](#automod)
 
 ## Pinning Messages
