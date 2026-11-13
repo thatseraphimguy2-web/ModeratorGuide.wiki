@@ -30,7 +30,7 @@ If you have 7tv installed and the "Swipe Moderation Controls" toggle on, you can
 ### Mobile
 Tap on the user's name, and scroll down until the "Delete Message" option appears and select it.
 
-## Timing Out Or Banning
+## Timing Out or Banning
 ### Desktop
 In standard desktop view, you can click on a user's name to bring up their user card. From here, you can click:  
 * 🚫 to ban them  
