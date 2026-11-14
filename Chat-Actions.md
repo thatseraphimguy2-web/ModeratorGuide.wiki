@@ -56,6 +56,8 @@ In standard desktop view, you can click on a user's name to bring up their user 
 With "Show Mod Icons" toggled on as above, the first three icons will also appear beside each message.
 As above, if you have 7tv installed, you can click and drag further until the bar turns orange (timing out, with the duration increasing the further you drag) or red (banning).
   
+https://github.com/user-attachments/assets/8e3dc7d2-c10a-4632-afe3-190c48b80095
+  
 ### Mobile
 In the mobile app, it is also easy to time out or ban someone (so easy in fact, you can do it while holding your phone weird while going up stairs - TWICE). Tap on the user's name to bring up their user card. One of the very first things you will see is a series of buttons for timing out or banning that user. To modify the timeout duration, scroll to the bottom of the user card - the maximum duration is 10 minutes.
   
