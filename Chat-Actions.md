@@ -14,14 +14,15 @@ Pinning messages attaches them to the top of chat for all to see.
 ### Desktop
 Pinning on desktop is very straightforward. Hover over a message and a small pin icon will appear. Click it, and it and you will be asked to confirm you want to pin that particular message. Once pinned, you will be asked to set a duration, with the default being 20 minutes. Even once it's been pinned, you can unpin it at any time by clicking the three vertical dots and selecting "Unpin this message"
   
+<img width="525" height="72" alt="Twitch Chat Screenshot" src="https://github.com/user-attachments/assets/bf814d03-a6fe-4b2c-be33-378fe29ac9b2"/>
+  
 ### Mobile
-Pinning on mobile, however, can be a godforsaken nightmare, depending on your application version. I will include screenshots of both the old and the new versions, just to cover the bases.
+Pinning on mobile has become a **LOT** easier since the application update.
   
 **New:**  
 To pin a message, long-press on that message and you will be presented with three options - pin, copy, or reply. Select "pin" to pin the message. From there, the pinned message can be interacted with. Select "Unpin after" to be able to set the duration of the pin.
   
-**Old:**  
-~~Don't even try it's not worth it~~ To pin a message, tap on the user's name to bring up their user card. From there, scroll down until "Pin message" is displayed. Press this to pin the message (hope you tapped on the right message!). Please note that a) you cannot pin your own messages and b) there is no way to set the duration of the pinned message, it will expire after the default 20 minutes.
+<img width=50% height=50% alt="Twitch Mobile Application Screenshot" src="https://github.com/user-attachments/assets/b7407cec-1c9b-433e-a8a5-66242f337ce9" />
   
 [Back to top](#top)
   
