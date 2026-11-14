@@ -27,8 +27,8 @@ The most common slash commands you will use are:
 * `/unban` `[user]` - reverses the ban on the specified user
 
 ### Other
-* `/poll` - opens the Poll menu - see [Polls](#Polls)
-* `/prediction` - opens the Prediction menu - see [Predictions](#Predictions)
+* `/poll` - opens the Poll menu - see [Polls](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/chat-actions#polls)
+* `/prediction` - opens the Prediction menu - see [Predictions](https://github.com/thatseraphimguy2-web/ModeratorGuide/wiki/chat-actions#predictions)
 * `/shoutout [user]` - used to highlight a particular user's channel, providing chat a link to easily follow them. There is also a `!shoutout` command; either can be used. Often used to promote Avira's streamer friends in chat if the auto-shoutout doesn't go off
 * `/announce [message]` - used to show a particularly highlighted message in chat. Often mis-used by Seraphim for nefarious purposes, it is designed to help chatters know of important information either in the current stream or upcoming streams
 * `/raid [user]` - begins the raid countdown into the specified user's channel. Avira will most often be the initiator of this command, but it is good to know just in case
