@@ -127,3 +127,20 @@ This is not part of the panels on the left-hand side, but instead a hidden tab o
 * Viewers
   
 [Back to top](#top)
+
+# Mobile
+The Mod View on mobile is quite significantly different from the Desktop view. The buttons along the bottom are:
+* [AutoMod Queue](#automod-queue)
+* [Activity Feed](#activity-feed)
+* [Chat](#chat)
+* [Mod Actions](#mod-actions)
+* [Predictions](#predictions)
+* [Quick Menu](#quick-menu)
+* [Reward Requests Queue](#reward-request-queue)
+  
+As most of the modules perform the same functions as on Desktop, I have linked back to the sections above. The only one that is different is...
+
+## Quick Actions
+This is a series of buttons that allow for quick access to several different moderator functions, and is probably one of the most useful parts of mobile Mod View. I'll be honest - I haven't tried many of these options, as I prefer moderating through chat itself.
+  
+<img width=50% height=50% src="https://github.com/user-attachments/assets/7bb87834-38f1-4960-9e3f-422884b6da20" />
