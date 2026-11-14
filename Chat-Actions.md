@@ -39,7 +39,7 @@ If you have 7tv installed and the "Swipe Moderation Controls" toggle on, you can
 <img width=50% height=50% src="https://github.com/user-attachments/assets/79cddbaf-3b98-4392-8dc3-89145d7f8b8e" />
   
 ### Mobile
-Tap on the user's name, and scroll down until the "Delete Message" option appears and select it. Alternatively, long-press on the message and select "Delete Message".
+Tap on the user's name and select "Delete Message". Alternatively, long-press on the message and select "Delete Message".
   
 <img width=25% height=25% src="https://github.com/user-attachments/assets/0bbf853b-806f-45a7-ad8e-15ec222936b9"/>
   
