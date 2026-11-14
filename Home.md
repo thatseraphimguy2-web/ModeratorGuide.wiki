@@ -1,5 +1,5 @@
 # Welcome to the AviraWynn Moderator Wiki!
-<img width="1545" height="2000" alt="4f33cf12-19d0-4c40-905e-316d62af7680" src="https://github.com/user-attachments/assets/575abb67-5c7a-4c0b-9d8c-6e12e953976c" />
+<img width=50% height=50% alt="Art of AviraWynn as a Furby (yes, it is as cursed as you think it is)" src="https://github.com/user-attachments/assets/575abb67-5c7a-4c0b-9d8c-6e12e953976c"/>
 This page is intended to act as a repository for the rules, guidelines, and tools used in moderating Twitch streams. The content is geared towards AviraWynn, but may be applicable or useful in other streams/communities too.
 
 ## Rules and Guidelines
