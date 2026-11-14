@@ -3,7 +3,10 @@ While the vast majority of moderation activities can be done in regular chat vie
   
 # Desktop
 The initial appearance on desktop may be slightly overwhelming, but one of the best things about Mod View is how much you can customise it to your needs. For any of the available modules, you can click the three vertical dots and select "Minimize to Dock" to have it moved to the side bar. Conversely, you can click any of the icons on the side bar, click the three vertical dots, and select "Move to Grid" to have it appear on screen. You can also select "Popout" to have that module appear in its own browser window, freeing up space in the grid while maintaining visibility. You can also rearrange and resize the grid as needed.
-
+  
+This is typically the layout I use:
+<img width=50% height=50% src="https://github.com/user-attachments/assets/95599745-4a2d-433b-9b9d-ee90dea0dcdc" />
+  
 The modules are:
 * [Stream](#stream)
 * [Chat](#chat)
@@ -110,6 +113,8 @@ This is most useful in the context of a Subathon, where the activity feed can be
 This is where channel point redeems are managed. The system is odd - when a channel point redeem is used, it sends a "request" to the queue. This request can be approved or denied by moderators. However, in most cases, the redeem is handled by an external party (in our case, MixItUp), where it bypasses the queue completely, and appears on-stream or in-chat almost instantaneously. There are exceptions (such as the Shiny Rock redeem) that need to be handled manually, but for the most part the Reward Requests queue can be ignored.
   
 Another exception is the refunding of channel points, either if a redeem is broken, missed, or in the case of moderators, deliberately refunded. To do this, I often find it easier to click the "<" in the Reward Requests Queue panel. This will show a list of each redeem, and the number of queued requests for each one. Clicking into each list allows you to either "Complete" or "Reject" redeems, either individually or in bulk. Completing a redeem will remove it from the queue, where Rejecting it will refund channel points to the user. Even if a redeem has already been completed (such as throwing Rupees or spawning the Keys of Doom) it can be Rejected to refund the points.
+  
+<img width="902" height="873" alt="Screenshot 2026-11-14 170950" src="https://github.com/user-attachments/assets/4b7838c3-b106-41ef-b9d8-78b5a33adcb5" />
   
 [Back to top](#top)
 
