@@ -4,7 +4,7 @@ While the vast majority of moderation activities can be done in regular chat vie
 # Desktop
 The initial appearance on desktop may be slightly overwhelming, but one of the best things about Mod View is how much you can customise it to your needs. For any of the available modules, you can click the three vertical dots and select "Minimize to Dock" to have it moved to the side bar. Conversely, you can click any of the icons on the side bar, click the three vertical dots, and select "Move to Grid" to have it appear on screen. You can also select "Popout" to have that module appear in its own browser window, freeing up space in the grid while maintaining visibility. You can also rearrange and resize the grid as needed.
   
-This is typically the layout I use:
+This is typically the layout I use:  
 <img width=50% height=50% src="https://github.com/user-attachments/assets/95599745-4a2d-433b-9b9d-ee90dea0dcdc" />
   
 The modules are:
