@@ -14,15 +14,17 @@ Pinning messages attaches them to the top of chat for all to see.
 ### Desktop
 Pinning on desktop is very straightforward. Hover over a message and a small pin icon will appear. Click it, and it and you will be asked to confirm you want to pin that particular message. Once pinned, you will be asked to set a duration, with the default being 20 minutes. Even once it's been pinned, you can unpin it at any time by clicking the three vertical dots and selecting "Unpin this message"
   
-<img width="525" height="72" alt="Twitch Chat Screenshot" src="https://github.com/user-attachments/assets/bf814d03-a6fe-4b2c-be33-378fe29ac9b2"/>
+<img width="525" height="72" src="https://github.com/user-attachments/assets/bf814d03-a6fe-4b2c-be33-378fe29ac9b2"/>
   
 ### Mobile
 Pinning on mobile has become a **LOT** easier since the application update.
   
 **New:**  
-To pin a message, long-press on that message and you will be presented with three options - pin, copy, or reply. Select "pin" to pin the message. From there, the pinned message can be interacted with. Select "Unpin after" to be able to set the duration of the pin.
+To pin a message, long-press on that message and you will be presented with multiple options - pin, copy, delete, or reply. Select "pin" to pin the message. From there, the pinned message can be interacted with. Select "Unpin after" to be able to set the duration of the pin.
   
-<img width=50% height=50% alt="Twitch Mobile Application Screenshot" src="https://github.com/user-attachments/assets/b7407cec-1c9b-433e-a8a5-66242f337ce9" />
+<img width=50% height=50% src="https://github.com/user-attachments/assets/b7407cec-1c9b-433e-a8a5-66242f337ce9"/>
+  
+<img width=50% height=50% src="https://github.com/user-attachments/assets/76b96ed6-b8bb-4415-a1e9-848507841dbc"/>
   
 [Back to top](#top)
   
@@ -34,8 +36,12 @@ Sometimes, someone will say something that you don't want people to see, but isn
 Beside each message, there will be four small icons, one of them a trash can. This isn't Avira's home, but a button that can be used to delete that message.
 If you have 7tv installed and the "Swipe Moderation Controls" toggle on, you can instead click and drag from the left-hand side until the bar turns yellow and says "Delete". Once released, the message will be deleted.
   
+<img width=50% height=50% src="https://github.com/user-attachments/assets/79cddbaf-3b98-4392-8dc3-89145d7f8b8e" />
+  
 ### Mobile
-Tap on the user's name, and scroll down until the "Delete Message" option appears and select it.
+Tap on the user's name, and scroll down until the "Delete Message" option appears and select it. Alternatively, long-press on the message and select "Delete Message".
+  
+<img width=25% height=25% src="https://github.com/user-attachments/assets/0bbf853b-806f-45a7-ad8e-15ec222936b9"/>
   
 [Back to top](#top)
   
@@ -57,7 +63,9 @@ In the mobile app, it is also easy to time out or ban someone (so easy in fact, 
   
 ## AutoMod
 AutoMod is a Twitch-based system that acts as a filter for chat messages. If a chat message passes through that matches one of the blocked terms, it is held by AutoMod until a (human) moderator either approves or denies it.  
-Both desktop and mobile have the same user experience with AutoMod - the message will show up as highlighted in the chat itself, with the reason the message was held and an option to approve or deny it. The message will also appear in the AutoMod Queue pane of [[Moderator View]].
+Both desktop and mobile have the same user experience with AutoMod - the message will show up as highlighted in the chat itself, with the reason the message was held and an option to approve or deny it. The only difference is that in mobile, you swipe to the right to allow the message, and swipe to the left to deny it. The message will also appear in the AutoMod Queue pane of [[Moderator View]].
+  
+<img width=50% height=50% src="https://github.com/user-attachments/assets/05e162cb-61b5-4004-99d4-dadf93dbd7bf"/>
   
 [Back to top](#top)
   
@@ -68,6 +76,9 @@ Polls are used when a decision has to be made, or if an opinion is being gathere
 * Settings - the default is one vote per person, however additional votes can be allowed. These additional votes can be set at a cost of X channel points per vote.
 * Duration - the length of time the poll is open for voting. Ranges from 60 seconds to 10 minutes.
 Once the poll has concluded, the winning response is displayed at the top of chat.
+  
+<img width=50% height=50% src="https://github.com/user-attachments/assets/aa7725cf-7bc6-4095-afbd-b39d6de62c76" />
+
   
 [Back to top](#top)
   
@@ -80,5 +91,7 @@ Once the prediction has been set up, both chatters and moderators will be able t
 For example: if you wagered 10% of the total channel points *for that option*, you will receive 10% of the *total channel points* wagered.
   
 **It is important to note that moderators who take part in the prediction are barred from confirming the outcome.** This prevents mods from abusing the system. Make sure at least one mod (normally the person who set it up) does not take part in the prediction so that they can close it.
+
+<img width=50% height=50% src="https://github.com/user-attachments/assets/1df2c2a1-07ee-4d83-bd2b-06077a2aceaa" />
   
 [Back to top](#top)
